@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaddam Sushma Sri | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#1d2a26",
+            emerald: "#0b6b50",
+            canvas: "#f7f5f0"
+          },
+          fontFamily: {
+            display: ["Georgia", "serif"]
+          }
+        }
+      }
+    }
+  </script>
+  <script src="script.js" defer></script>
+  <style>
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      background: linear-gradient(160deg, #ecfdf5, #f5f3ff 45%, #fff7ed) fixed
+    }
+
+    section article {
+      transition: transform .25s, box-shadow .25s
+    }
+
+    section article:hover {
+      box-shadow: 0 12px 30px rgb(11 107 80 / .15)
+    }
+  </style>
+</head>
+
+<body class="bg-canvas text-ink antialiased">
+  <div class="mx-auto max-w-5xl px-5">
+    <nav class="flex flex-wrap items-center justify-between gap-4 py-6" aria-label="Main navigation">
+      <b>Gaddam Sushma Sri</b>
+      <div class="flex flex-wrap gap-5 text-sm font-medium">
+        <a class="hover:text-emerald" href="#about">About</a>
+        <a class="hover:text-emerald" href="#experience">Experience</a>
+        <a class="hover:text-emerald" href="#skills">Skills</a>
+        <a class="hover:text-emerald" href="#projects">Projects</a>
+        <a class="hover:text-emerald" href="#moodle-clients">Moodle Clients</a>
+        <a class="hover:text-emerald" href="#contact">Contact</a>
+      </div>
+    </nav>
+    <header
+      class="my-8 rounded-3xl bg-gradient-to-br from-teal-100 via-violet-100 to-orange-100 px-7 py-14 shadow-sm md:px-12">
+      <!-- YOUR PHOTO: add photo.jpg next to index.html -->
+      <img src="photo.jpg" alt="Gaddam Sushma Sri" onerror="this.remove()"
+        class="mb-6 h-40 w-40 rounded-full border-4 border-white object-cover shadow-lg">
+      <h1 class="mb-5 font-display text-5xl font-bold leading-tight md:text-7xl">Hi, I'm <span
+          class="text-emerald">Gaddam Sushma Sri</span></h1>
+      <p class="mb-2 text-lg font-bold text-emerald">Frontend Developer | React.js · Next.js · TypeScript · Node.js</p>
+      <p>Hyderabad, India · 5+ years building scalable, high-performance web applications for EdTech and healthcare
+        platforms.</p>
+      <div class="mt-7 flex flex-wrap gap-3">
+        <a class="rounded-full bg-emerald px-6 py-3 font-semibold text-white transition hover:brightness-110"
+          href="#projects">See my work</a>
+        <a class="rounded-full border-2 border-emerald px-6 py-3 font-semibold text-emerald transition hover:bg-emerald hover:text-white"
+          href="gaddamsushma.pdf" target="_blank" rel="noopener">View resume</a>
+      </div>
+    </header>
+
+    <section id="about" class="py-10">
+      <h2 class="mb-6 font-display text-3xl font-bold">About me</h2>
+      <p>Frontend-focused full-stack JavaScript developer with 5+ years building scalable, high-performance web apps
+        for EdTech and healthcare platforms using React.js, Next.js, TypeScript, and Node.js. Built a full-stack course
+        CMS and an internal operations console, and led legacy-to-modern migrations that improved page speed and
+        SEO. Strong in reusable component libraries, design systems, REST API integration, and JWT authentication.
+        Available immediately</p>
+    </section>
+
+    <section id="experience" class="pt-10 pb-14">
+      <h2 class="mb-6 font-display text-3xl font-bold">Work Experience</h2>
+      <article class="rounded-2xl border-l-4 border-emerald bg-white p-6 shadow-sm transition hover:-translate-y-1">
+        <div class="mb-4 flex flex-wrap justify-between gap-4">
+          <div>
+            <h3 class="text-xl font-bold">Software Developer</h3>
+            <p class="text-sm opacity-70">MeDVARSITY · Hyderabad</p>
+          </div>
+          <p class="text-sm opacity-70">Aug 2021 – Oct 2026</p>
+        </div>
+        <p class="mb-4">Led architecture and end-to-end delivery for EdTech and healthcare web platforms serving
+          thousands
+          of learners. Contributed across a 10–15 member engineering team and owned approximately 70% of the work on
+          Medvarsity and Assimilate and 90% of the work on Kitee.</p>
+        <ul class="list-disc space-y-2 pl-5">
+          <li>Developed scalable React.js, Next.js, TypeScript, and Tailwind CSS applications with reusable components
+            and a standardized design system.</li>
+          <li>Designed and built a full-stack course CMS with CRUD workflows, publishing controls, form validation,
+            role-based access, and MySQL-backed course and media data.</li>
+          <li>Extended the CMS into an internal operations console for course status monitoring and daily administrative
+            workflows.</li>
+          <li>Built responsive, SEO-friendly public course catalog pages and integrated REST APIs to keep listings
+            synchronized with the CMS in real time.</li>
+          <li>Led legacy-to-modern framework migrations, reducing average page load time from about 1 minute to 10
+            seconds through fewer API calls and image optimization.</li>
+          <li>Secured applications with JWT-based authentication and role-based access controls.</li>
+          <li>Partnered with backend developers, designers, and QA engineers to debug, test, optimize performance, and
+            deliver accessible responsive interfaces.</li>
+          <li>Performed unit testing and positive and negative test scenarios, with Git, CI/CD, and Docker-based
+            delivery workflows.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="skills" class="py-14">
+      <h2 class="mb-6 font-display text-3xl font-bold">Technical Skills</h2>
+      <div class="grid gap-5 sm:grid-cols-2">
+        <article class="rounded-2xl border-t-4 border-violet-500 bg-white p-6 shadow-sm">
+          <h3 class="mb-2 text-lg font-bold">Frontend</h3>
+          <p>React.js, React Hooks, Next.js, TypeScript, JavaScript, HTML5, CSS, Tailwind CSS, Redux, SSR</p>
+        </article>
+        <article class="rounded-2xl border-t-4 border-orange-500 bg-white p-6 shadow-sm">
+          <h3 class="mb-2 text-lg font-bold">Backend & Data</h3>
+          <p>Node.js, REST APIs, JWT authentication, MySQL, SQL</p>
+        </article>
+        <article class="rounded-2xl border-t-4 border-sky-500 bg-white p-6 shadow-sm">
+          <h3 class="mb-2 text-lg font-bold">Platforms</h3>
+          <p>Moodle, WordPress, PHP, WAMP</p>
+        </article>
+        <article class="rounded-2xl border-t-4 border-pink-500 bg-white p-6 shadow-sm">
+          <h3 class="mb-2 text-lg font-bold">Tools & Practices</h3>
+          <p>Git, GitHub, Bitbucket, CI/CD, Docker, WAMP, design systems, accessibility, testing, SEO, performance
+            optimization</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="py-14">
+      <h2 class="mb-6 font-display text-3xl font-bold">Key Projects</h2>
+      <div class="grid gap-5">
+        <article
+          class="rounded-2xl border-t-4 border-violet-500 bg-white p-6 shadow-sm transition hover:-translate-y-1">
+          <div class="flex flex-wrap items-start justify-between gap-3">
+            <div>
+              <h3 class="text-xl font-bold">Medvarsity — Healthcare EdTech Platform</h3>
+              <p class="mt-1 text-sm opacity-70">React.js · Next.js · Node.js · MySQL · 2022–2026</p>
+            </div>
+            <span class="rounded-full bg-emerald/10 px-3 py-1 text-xs font-bold text-emerald">Full-Stack CMS</span>
+          </div>
+          <div>
+            <h4 class="mb-2 font-bold">CMS & Administration</h4>
+            <ul class="list-disc space-y-2 pl-5">
+              <li>CMS: Designed and built a full-stack CMS with React.js and Node.js, with CRUD workflows for course creation, editing, publishing, and deletion, plus form validation and role-based access controls.</li>
+              <li>APIs & data: Designed REST APIs and MySQL schemas for course content, metadata, and media, and built reusable React components for the admin interface.</li>
+              <li>Operations console: Extended the CMS architecture into an internal operations tool using shared components and API patterns, with dashboards and workflows for the operations team to monitor course status and handle daily administrative tasks.</li>
+              <li>Public website: Built responsive, SEO-friendly course catalog pages on medvarsity.com with React.js and Next.js, integrated with backend APIs so listings stay in sync with the CMS in real time.</li>
+            </ul>
+          </div>
+        </article>
+        <article
+          class="rounded-2xl border-t-4 border-orange-500 bg-white p-6 shadow-sm transition hover:-translate-y-1">
+          <div class="flex flex-wrap items-start justify-between gap-3">
+            <div>
+              <h3 class="text-xl font-bold">Assimilate — Webinar Platform</h3>
+              <p class="mt-1 text-sm opacity-70">React.js · Node.js · WordPress · PHP · 2023–2026</p>
+            </div>
+            <span class="rounded-full bg-emerald/10 px-3 py-1 text-xs font-bold text-emerald">Platform
+              Modernization</span>
+          </div>
+          <ul class="mt-5 list-disc space-y-2 pl-5">
+            <li>Modernized WordPress webinar pages with PHP, improved accessibility, reorganized page structure, and
+              enhanced SEO maintainability.</li>
+            <li>Automated Zoom meeting creation directly from the website, removing a manual scheduling step.</li>
+            <li>Built bulk PDF certificate delivery with certificate preview and email distribution for 1,000+ attendees
+              per batch.</li>
+            <li>Re-architected the platform into React and Node.js, automating webinar creation, meeting setup, and
+              certificate delivery that previously required 4–5 days of manual work.</li>
+          </ul>
+        </article>
+        <article class="rounded-2xl border-t-4 border-sky-500 bg-white p-6 shadow-sm transition hover:-translate-y-1">
+          <div class="flex flex-wrap items-start justify-between gap-3">
+            <div>
+              <h3 class="text-xl font-bold">Kitee — Learning Platform</h3>
+              <p class="mt-1 text-sm opacity-70">Moodle · PHP · MySQL · Node.js · 2021–2024</p>
+            </div>
+            <span class="rounded-full bg-emerald/10 px-3 py-1 text-xs font-bold text-emerald">100K+ User
+              Migration</span>
+          </div>
+          <ul class="mt-5 list-disc space-y-2 pl-5">
+            <li>Led migration of 100,000+ users to a Node.js system with data mapping, authentication, validation,
+              backups, cross-verification, and missing-data restoration.</li>
+            <li>Supported migration of 25+ courses from Moodle to a Python-based platform through APIs, database
+              analysis,
+              unwanted-data identification, and course structure mapping.</li>
+            <li>Customized Moodle modules and core functionality using PHP and MySQL where standard plugins were
+              insufficient.</li>
+            <li>Resolved learner login, enrollment, and course access issues and validated migrated courses against the
+              original Moodle versions for accuracy.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="moodle-clients" class="py-14">
+      <h2 class="mb-6 font-display text-3xl font-bold">Moodle Client Implementations</h2>
+      <p class="mb-6 max-w-3xl">Custom Moodle and WordPress implementations delivered for enterprise and academic
+        clients, covering frontend ownership, platform migration, user/course setup, role-based reporting, branding, and
+        custom integrations.</p>
+      <div class="grid gap-5 md:grid-cols-2">
+        <article class="rounded-2xl border-t-4 border-violet-500 bg-white p-6 shadow-sm">
+          <h3 class="mb-2 text-xl font-bold">ASC</h3>
+          <p class="mb-3 text-sm opacity-70">WordPress · Frontend Leadership</p>
+          <ul class="list-disc space-y-2 pl-5">
+            <li>Led the project and worked directly with the client.</li>
+            <li>Owned 100% of the frontend development in WordPress.</li>
+            <li>Coordinated implementation requirements and delivered the client-facing interface.</li>
+          </ul>
+        </article>
+        <article class="rounded-2xl border-t-4 border-orange-500 bg-white p-6 shadow-sm">
+          <h3 class="mb-2 text-xl font-bold">Nestle</h3>
+          <p class="mb-3 text-sm opacity-70">Moodle · Courses · Reporting · Certificates</p>
+          <ul class="list-disc space-y-2 pl-5">
+            <li>Created courses organized around the client's academic structure.</li>
+            <li>Built role-based reports so stakeholders could view only relevant information.</li>
+            <li>Generated certificates in bulk for learners and managed reporting workflows.</li>
+          </ul>
+        </article>
+        <article class="rounded-2xl border-t-4 border-sky-500 bg-white p-6 shadow-sm">
+          <h3 class="mb-2 text-xl font-bold">AMR</h3>
+          <p class="mb-3 text-sm opacity-70">WordPress to Moodle · Migration</p>
+          <ul class="list-disc space-y-2 pl-5">
+            <li>Completed an end-to-end migration from WordPress into Moodle.</li>
+            <li>Carried over users and courses without data loss.</li>
+            <li>Rebuilt existing webpages natively within Moodle to preserve the learning experience.</li>
+          </ul>
+        </article>
+        <article class="rounded-2xl border-t-4 border-pink-500 bg-white p-6 shadow-sm">
+          <h3 class="mb-2 text-xl font-bold">Lupin</h3>
+          <p class="mb-3 text-sm opacity-70">Moodle · Course Workflows · Branding</p>
+          <ul class="list-disc space-y-2 pl-5">
+            <li>Configured course creation workflows for administrators and instructors.</li>
+            <li>Built the Moodle home page to match the client's branding and structure.</li>
+            <li>Customized the platform experience around the organization's requirements.</li>
+          </ul>
+        </article>
+        <article class="rounded-2xl border-t-4 border-teal-500 bg-white p-6 shadow-sm md:col-span-2">
+          <h3 class="mb-2 text-xl font-bold">Custom Moodle Development</h3>
+          <p class="mb-3 text-sm opacity-70">PHP · MySQL · REST APIs · Custom Plugins</p>
+          <ul class="list-disc space-y-2 pl-5">
+            <li>Built custom reports and REST APIs for client-specific requirements.</li>
+            <li>Developed an API for automatic login and connected it through a custom Moodle plugin.</li>
+            <li>Modified Moodle core files when standard plugins and hooks were not sufficient.</li>
+            <li>Extended Moodle modules, integrated custom functionality, and troubleshot login, enrollment, and course
+              access issues.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="py-14">
+      <h2 class="mb-6 font-display text-3xl font-bold">Education & Languages</h2>
+      <div class="grid gap-5 md:grid-cols-2">
+        <article class="rounded-2xl border-t-4 border-violet-500 bg-white p-6 shadow-sm">
+          <h3 class="mb-2 text-lg font-bold">Education</h3>
+          <p>B.Tech, Computer Science and Engineering<br>Kasireddy Narayan Reddy College of Engineering & Research ·
+            2021 · 7.5 CGPA</p>
+        </article>
+        <article class="rounded-2xl border-t-4 border-orange-500 bg-white p-6 shadow-sm">
+          <h3 class="mb-2 text-lg font-bold">Languages</h3>
+          <p>Telugu · English · Hindi</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="py-14">
+      <h2 class="mb-6 font-display text-3xl font-bold">Contact</h2>
+      <p>Available immediately for frontend and full-stack opportunities.</p>
+      <div class="mt-7 flex flex-wrap gap-3">
+        <a class="rounded-full bg-emerald px-6 py-3 font-semibold text-white"
+          href="mailto:gaddamsushmasrisrinu222@gmail.com">Email me</a>
+        <a class="rounded-full border-2 border-emerald px-6 py-3 font-semibold text-emerald"
+          href="tel:+919346786172">Call me</a>
+        <a class="rounded-full border-2 border-emerald px-6 py-3 font-semibold text-emerald"
+          href="https://www.linkedin.com/in/gaddam-sushmasri-6a818a197/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="rounded-full border-2 border-emerald px-6 py-3 font-semibold text-emerald"
+          href="https://github.com/sushmasrigaddam/course-platform" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+    <footer class="py-10 opacity-70">© <span id="current-year">2026</span> Gaddam Sushma Sri</footer>
+  </div>
+</body>
+
+</html>
